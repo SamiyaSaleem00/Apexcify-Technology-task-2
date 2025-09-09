@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ <div class="calculator">
+    <div class="brand">CASIO fx-991</div>
+    <input type="text" id="display" disabled>
+
+    <div class="buttons">
+      <!-- Top row -->
+      <button class="red" onclick="clearDisplay()">AC</button>
+      <button class="red" onclick="backspace()">DEL</button>
+      <button class="blue" onclick="insert('(')">(</button>
+      <button class="blue" onclick="insert(')')">)</button>
+
+      <!-- Scientific functions -->
+      <button class="blue" onclick="insert('sin(')">sin</button>
+      <button class="blue" onclick="insert('cos(')">cos</button>
+      <button class="blue" onclick="insert('tan(')">tan</button>
+      <button class="blue" onclick="insert('π')">π</button>
+
+      <button class="blue" onclick="insert('log(')">log</button>
+      <button class="blue" onclick="insert('ln(')">ln</button>
+      <button class="blue" onclick="insert('√(')">√</button>
+      <button class="blue" onclick="insert('^')">x^y</button>
+
+      <!-- Numbers & Operators -->
+      <button class="num" onclick="insert('7')">7</button>
+      <button class="num" onclick="insert('8')">8</button>
+      <button class="num" onclick="insert('9')">9</button>
+      <button class="op" onclick="insert('/')">÷</button>
+
+      <button class="num" onclick="insert('4')">4</button>
+      <button class="num" onclick="insert('5')">5</button>
+      <button class="num" onclick="insert('6')">6</button>
+      <button class="op" onclick="insert('*')">×</button>
+
+      <button class="num" onclick="insert('1')">1</button>
+      <button class="num" onclick="insert('2')">2</button>
+      <button class="num" onclick="insert('3')">3</button>
+      <button class="op" onclick="insert('-')">−</button>
+
+      <button class="num" onclick="insert('0')">0</button>
+      <button class="num" onclick="insert('.')">.</button>
+      <button class="blue" onclick="insert('%')">%</button>
+      <button class="op" onclick="insert('+')">+</button>
+
+      <!-- Bottom row -->
+      <button class="equal" onclick="calculate()">=</button>
+    </div>
+  </div>
+    <script src="./node.js"></script>
+</body>
+
+</html>
